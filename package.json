@@ -52,7 +52,7 @@
     "demo"
   ],
   "author": "Softwarity",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "devDependencies": {
     "@vitest/coverage-v8": "^4.0.17",
     "happy-dom": "^20.3.1",

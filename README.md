@@ -363,4 +363,4 @@ npm run build
 
 ## License
 
-MIT - [Softwarity](https://www.softwarity.io/)
+Apache-2.0 - [Softwarity](https://www.softwarity.io/)
