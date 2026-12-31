@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+---
+
+## 1.2.0
+
 ### Licensing
 
 - **Relicensed under Apache-2.0** - the project switched from MIT to Apache-2.0, for its explicit patent grant.
